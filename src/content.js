@@ -5,7 +5,7 @@ import pokemonImage from './assets/pokemon.jpg'
 const DEV_PROJECTS = 'https://maxsaunders.github.io/dev-projects/#'
 
 export const links = {
-  email: 'max@saunders.wiki',
+  email: 'saunders.max.k@gmail.com',
   linkedin: 'https://www.linkedin.com/in/max-saunders-09804b153/',
   github: 'https://github.com/MaxSaunders',
   resume: '/Max-Saunders-Resume.pdf',
