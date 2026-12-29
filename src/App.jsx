@@ -38,8 +38,8 @@ const Work = () => (
     <h2>Selected work</h2>
     <article className='loan'>
       <div>
-        <h3>Loan applications in 5 minutes, down from 30</h3>
-        <p>At Caylent, I helped a client cut the time it takes to process a loan application.</p>
+        <h3>Loan processing improved by 500%</h3>
+        <p>At Caylent, I helped a client process loan applications six times as fast.</p>
       </div>
       <dl className='loan-bars'>
         <div className='loan-before'><dt>Before</dt><dd>30 minutes</dd></div>
