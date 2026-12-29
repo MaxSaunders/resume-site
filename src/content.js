@@ -36,7 +36,7 @@ export const experience = [
         points: [
           'Architect AWS solutions and lead a three-person development team from design through launch.',
           'Act as the main technical contact for clients, turning their requirements into plans the team can build from.',
-          'Delivered work that led clients to renew their contracts.',
+          'Delivered work that led customers to re-sign, with new contracts worth millions of dollars.',
         ],
       },
       {
