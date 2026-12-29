@@ -1,16 +1,16 @@
 :root {
-  --ground: #ffc93c;
-  --ink: #16205b;
-  --accent: #2b4be0;
-  --haze: #c3cfff;
-  --tint: #eef1fb;
-  --muted: #535b88;
+  --ground: #14243d;
+  --ink: #14243d;
+  --accent: #2c69b0;
+  --haze: #b4c6dc;
+  --tint: #f4f6f9;
+  --muted: #56647a;
   /* Text and buttons on the --ground colour, and solved tiles */
-  --on-ground: var(--ink);
-  --on-ground-inverse: #fff;
-  --right: var(--ink);
+  --on-ground: #fff;
+  --on-ground-inverse: var(--ink);
+  --right: #3b7dc9;
   --on-right: #fff;
-  --bar: var(--ground);
+  --bar: #6fa8e0;
   --tile: #fff;
 
   font-family: 'Mona Sans Variable', system-ui, sans-serif;
@@ -30,8 +30,7 @@ a:hover { text-decoration-thickness: 0.16em; }
 .top :focus-visible, .contact :focus-visible { outline-color: var(--on-ground); }
 
 h1, h2, h3, .site-name, .contact-email, .tile {
-  font-stretch: 118%;
-  font-weight: 800;
+  font-weight: 650;
   line-height: 1.08;
   letter-spacing: -0.02em;
   text-wrap: balance;
@@ -93,6 +92,8 @@ h4 { font-size: 1.0625rem; font-weight: 700; }
   color: var(--ink);
   font-family: inherit;
   font-size: clamp(1.5rem, 7vw, 2.35rem);
+  font-stretch: 118%;
+  font-weight: 800;
   letter-spacing: 0;
   cursor: pointer;
   user-select: none;
