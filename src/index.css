@@ -11,6 +11,7 @@
   --right: var(--ink);
   --on-right: #fff;
   --bar: var(--ground);
+  --tile: #fff;
 
   font-family: 'Mona Sans Variable', system-ui, sans-serif;
   font-size: 1.0625rem;
@@ -88,7 +89,7 @@ h4 { font-size: 1.0625rem; font-weight: 700; }
   padding: 0;
   border: 0;
   border-radius: 18%;
-  background: #fff;
+  background: var(--tile);
   color: var(--ink);
   font-family: inherit;
   font-size: clamp(1.5rem, 7vw, 2.35rem);
