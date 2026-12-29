@@ -117,7 +117,7 @@ h4 { font-size: 1.0625rem; font-weight: 700; }
 }
 
 /* Work */
-.loan {
+.result {
   display: grid;
   grid-template-columns: minmax(0, 2fr) minmax(0, 3fr);
   gap: 2rem clamp(2rem, 6vw, 5rem);
@@ -128,14 +128,14 @@ h4 { font-size: 1.0625rem; font-weight: 700; }
   background: var(--ink);
   color: #fff;
 }
-.loan h3 { font-size: clamp(1.5rem, 2.6vw, 2.1rem); }
-.loan p { margin-top: 1rem; }
-.loan-bars { display: grid; gap: 1.25rem; }
-.loan-bars dt { font-weight: 600; }
-.loan-bars dd { display: flex; align-items: center; height: 3.5rem; margin-top: 0.35rem; font-weight: 800; white-space: nowrap; }
-.loan-before dd { padding-left: 1rem; border-radius: 0.6rem; background: var(--haze); color: var(--ink); }
-/* 5 of 30 minutes: drawn to scale against the bar above. */
-.loan-after dd::before { content: ''; flex: none; width: calc(100% * 5 / 30); height: 100%; margin-right: 1rem; border-radius: 0.6rem; background: var(--bar); }
+.result h3 { font-size: clamp(1.5rem, 2.6vw, 2.1rem); }
+.result p { margin-top: 1rem; }
+.result-bars { display: grid; gap: 1.25rem; }
+.result-bars dt { font-weight: 600; }
+.result-bars dd { display: flex; align-items: center; height: 3.5rem; margin-top: 0.35rem; font-weight: 800; white-space: nowrap; }
+.result-before dd { padding-left: 1rem; border-radius: 0.6rem; background: var(--haze); color: var(--ink); }
+/* One sixth: drawn to scale against the bar above. */
+.result-after dd::before { content: ''; flex: none; width: calc(100% / 6); height: 100%; margin-right: 1rem; border-radius: 0.6rem; background: var(--bar); }
 
 .work-pair, .projects { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 3rem clamp(2rem, 6vw, 5rem); margin-top: 3rem; }
 .work-pair p + p { margin-top: 0.75rem; }
@@ -170,7 +170,7 @@ h4 { font-size: 1.0625rem; font-weight: 700; }
   .waffle { width: 100%; max-width: 27rem; }
 }
 @media (max-width: 44rem) {
-  .loan, .work-pair, .projects, .job, .background { grid-template-columns: minmax(0, 1fr); }
+  .result, .work-pair, .projects, .job, .background { grid-template-columns: minmax(0, 1fr); }
   .site-header nav { gap: 0 1.1rem; }
   .site-header nav a { font-size: 1rem; }
 }

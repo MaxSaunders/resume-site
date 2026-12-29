@@ -36,14 +36,14 @@ const Hero = () => (
 const Work = () => (
   <section id='work' className='section wrap'>
     <h2>Selected work</h2>
-    <article className='loan'>
+    <article className='result'>
       <div>
-        <h3>Loan processing improved by 500%</h3>
-        <p>At Caylent, I helped a client process loan applications six times as fast.</p>
+        <h3>A client’s process improved by 500%</h3>
+        <p>On a consulting project, I helped a client get the same work done six times as fast.</p>
       </div>
-      <dl className='loan-bars'>
-        <div className='loan-before'><dt>Before</dt><dd>30 minutes</dd></div>
-        <div className='loan-after'><dt>After</dt><dd>5 minutes</dd></div>
+      <dl className='result-bars'>
+        <div className='result-before'><dt>Before</dt><dd>Original time</dd></div>
+        <div className='result-after'><dt>After</dt><dd>One sixth of the time</dd></div>
       </dl>
     </article>
     <div className='work-pair'>

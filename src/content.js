@@ -36,7 +36,7 @@ export const experience = [
         points: [
           'Architect AWS solutions and lead a three-person development team from design through launch.',
           'Act as the main technical contact for clients, turning their requirements into plans the team can build from.',
-          'Delivered work that led customers to re-sign, with new contracts worth millions of dollars.',
+          'Delivered work that led clients to renew their contracts.',
         ],
       },
       {
@@ -57,7 +57,7 @@ export const experience = [
         title: 'Software Engineer, AppDev',
         dates: 'Dec 2022 to Mar 2024',
         points: [
-          'Led a three-person team building full-stack apps for retail, AI, data storage and transport clients.',
+          'Led a three-person team building full-stack apps for a range of clients.',
           'Designed cloud architectures and CI/CD pipelines on AWS and Azure.',
         ],
       },
