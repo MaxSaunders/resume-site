@@ -124,7 +124,12 @@ const Waffle = () => {
       </div>
       <div className='waffle-status'>
         <p aria-live='polite'>{message}</p>
-        {!over && <p className='waffle-key'>Navy tiles are right. Pale blue ones belong elsewhere in that word.</p>}
+        {!over && (
+          <p className='waffle-key'>
+            <span>Right place</span>
+            <span className='key-near'>Right word, wrong place</span>
+          </p>
+        )}
         {over && (
           <button type='button' className='text-button' onClick={() => start(solved ? (index + 1) % PUZZLES.length : index)}>
             {solved ? 'Play another' : 'Try again'}

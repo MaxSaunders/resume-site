@@ -1,10 +1,16 @@
 :root {
-  --syrup: #ffc93c;
+  --ground: #ffc93c;
   --ink: #16205b;
-  --blue: #2b4be0;
+  --accent: #2b4be0;
   --haze: #c3cfff;
   --tint: #eef1fb;
   --muted: #535b88;
+  /* Text and buttons on the --ground colour, and solved tiles */
+  --on-ground: var(--ink);
+  --on-ground-inverse: #fff;
+  --right: var(--ink);
+  --on-right: #fff;
+  --bar: var(--ground);
 
   font-family: 'Mona Sans Variable', system-ui, sans-serif;
   font-size: 1.0625rem;
@@ -19,7 +25,8 @@ body, h1, h2, h3, h4, p, ul, dl, dd { margin: 0; }
 img { display: block; max-width: 100%; height: auto; }
 a { color: inherit; text-underline-offset: 0.2em; text-decoration-thickness: 0.08em; }
 a:hover { text-decoration-thickness: 0.16em; }
-:focus-visible { outline: 3px solid var(--blue); outline-offset: 3px; }
+:focus-visible { outline: 3px solid var(--accent); outline-offset: 3px; }
+.top :focus-visible, .contact :focus-visible { outline-color: var(--on-ground); }
 
 h1, h2, h3, .site-name, .contact-email, .tile {
   font-stretch: 118%;
@@ -43,7 +50,7 @@ h4 { font-size: 1.0625rem; font-weight: 700; }
 .skip-link:focus { left: 0.5rem; top: 0.5rem; }
 
 /* Header and hero */
-.top { background: var(--syrup); }
+.top { background: var(--ground); color: var(--on-ground); }
 .site-header { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 0.25rem 2rem; padding-block: 1.25rem; }
 .site-name { font-size: 1.2rem; text-decoration: none; }
 .site-header nav { display: flex; flex-wrap: wrap; gap: 0 1.5rem; }
@@ -61,16 +68,16 @@ h4 { font-size: 1.0625rem; font-weight: 700; }
 .actions { display: flex; flex-wrap: wrap; gap: 0.75rem; margin-top: 2rem; }
 .button {
   padding: 0.8rem 1.4rem;
-  border: 2px solid var(--ink);
+  border: 2px solid var(--on-ground);
   border-radius: 0.6rem;
-  background: var(--ink);
-  color: #fff;
+  background: var(--on-ground);
+  color: var(--on-ground-inverse);
   font-weight: 700;
   text-decoration: none;
 }
-.button:hover { background: var(--blue); border-color: var(--blue); }
-.button-quiet { background: transparent; color: var(--ink); }
-.button-quiet:hover { background: var(--ink); border-color: var(--ink); color: #fff; }
+.button:hover { text-decoration: underline; }
+.button-quiet { background: transparent; color: var(--on-ground); }
+.button-quiet:hover { background: var(--on-ground); color: var(--on-ground-inverse); }
 
 /* Puzzle */
 .waffle-board { display: grid; grid-template-columns: repeat(5, 1fr); gap: 0.5rem; }
@@ -91,12 +98,14 @@ h4 { font-size: 1.0625rem; font-weight: 700; }
   touch-action: manipulation;
 }
 .tile.is-near { background: var(--haze); }
-.tile.is-right { background: var(--ink); color: #fff; }
+.tile.is-right { background: var(--right); color: var(--on-right); }
 .tile[aria-disabled='true'] { cursor: default; }
 .tile:not([aria-disabled='true']):hover { box-shadow: inset 0 0 0 3px var(--ink); }
-.tile.is-picked { box-shadow: inset 0 0 0 5px var(--blue); }
+.tile.is-picked { box-shadow: inset 0 0 0 5px var(--accent); }
 .waffle-status { display: flex; flex-wrap: wrap; gap: 0 1rem; margin-top: 1rem; font-weight: 600; }
-.waffle-key { font-weight: 400; }
+.waffle-key { display: flex; flex-wrap: wrap; gap: 0 1.25rem; font-weight: 400; }
+.waffle-key span::before { content: ''; display: inline-block; width: 0.95em; height: 0.95em; margin-right: 0.45em; border-radius: 0.2em; background: var(--right); vertical-align: -0.1em; }
+.waffle-key .key-near::before { background: var(--haze); }
 .text-button { padding: 0; border: 0; background: none; color: inherit; font: inherit; font-weight: 800; text-decoration: underline; text-underline-offset: 0.2em; cursor: pointer; }
 
 @media (prefers-reduced-motion: no-preference) {
@@ -124,7 +133,7 @@ h4 { font-size: 1.0625rem; font-weight: 700; }
 .loan-bars dd { display: flex; align-items: center; height: 3.5rem; margin-top: 0.35rem; font-weight: 800; white-space: nowrap; }
 .loan-before dd { padding-left: 1rem; border-radius: 0.6rem; background: var(--haze); color: var(--ink); }
 /* 5 of 30 minutes: drawn to scale against the bar above. */
-.loan-after dd::before { content: ''; flex: none; width: calc(100% * 5 / 30); height: 100%; margin-right: 1rem; border-radius: 0.6rem; background: var(--syrup); }
+.loan-after dd::before { content: ''; flex: none; width: calc(100% * 5 / 30); height: 100%; margin-right: 1rem; border-radius: 0.6rem; background: var(--bar); }
 
 .work-pair, .projects { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 3rem clamp(2rem, 6vw, 5rem); margin-top: 3rem; }
 .work-pair p + p { margin-top: 0.75rem; }
@@ -148,7 +157,7 @@ h4 { font-size: 1.0625rem; font-weight: 700; }
 .more-projects { margin-top: 3rem; }
 
 /* Contact */
-.contact { padding-block: clamp(4rem, 9vw, 7rem); background: var(--syrup); }
+.contact { padding-block: clamp(4rem, 9vw, 7rem); background: var(--ground); color: var(--on-ground); }
 .contact h2 { max-width: 40rem; }
 .contact h2 + p { margin-top: 1rem; }
 .contact-email { display: inline-block; margin-top: 2rem; font-size: clamp(1rem, 5.4vw, 3.5rem); }
